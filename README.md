@@ -94,7 +94,7 @@ Backend-focused developer building REST APIs, secure authentication systems, pay
 <img src="https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
-<a href="https://pratyush-portfolio-khaki.vercel.app/">
+<a href="https://pratyush.us.ci/">
 <img src="https://img.shields.io/badge/Portfolio-0D1B2A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
 
