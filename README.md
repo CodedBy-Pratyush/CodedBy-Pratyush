@@ -105,44 +105,7 @@
 
 ### 💻 Most Used Languages
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodedBy-Pratyush&layout=compact&theme=transparent&hide_border=true&title_color=7C3AED&text_color=CBD5E1&bg_color=00000000" />
+<img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=CodedBy-Pratyush&layout=compact&langs_count=8&theme=transparent&hide_border=true" />
 
 <br/><br/>
-
-### 📈 GitHub Statistics
-
-<img width="65%" src="https://github-readme-stats.vercel.app/api?username=CodedBy-Pratyush&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=transparent&title_color=7C3AED&icon_color=22D3EE&text_color=CBD5E1&bg_color=00000000" />
-
-</div>
-
----
-
-## 04 / CONNECT
-
-<div align="center">
-
-<a href="https://pratyush.us.ci/">
-<img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="28" height="28" alt="Portfolio"/>
-</a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/CodedBy-Pratyush">
-<img src="https://cdn.simpleicons.org/github/FFFFFF" width="28" height="28" alt="GitHub"/>
-</a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://linkedin.com/in/pratyush-banerjee-0a0642284">
-<img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="28" height="28" alt="LinkedIn"/>
-</a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="mailto:pratyushbanerjee75@gmail.com">
-<img src="https://cdn.simpleicons.org/gmail/EA4335" width="28" height="28" alt="Email"/>
-</a>
-
-<br/><br/>
-
-**Building Today. Becoming Better Tomorrow.**
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:7C3AED,50:172554,100:09090B" />
-
 </div>
