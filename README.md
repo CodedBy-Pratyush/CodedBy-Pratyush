@@ -1,90 +1,134 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,50:1B4965,100:38BDF8&height=220&section=header&text=Pratyush%20Banerjee&fontSize=48&fontColor=E0F7FA&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20Backend%20%7C%20GenAI&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1B2A,50:1B4965,100:38BDF8\&height=220\&section=header\&text=Pratyush%20Banerjee\&fontSize=48\&fontColor=E0F7FA\&animation=fadeIn\&fontAlignY=36\&desc=Full%20Stack%20Developer%20%7C%20Backend%20%7C%20GenAI\&descAlignY=58\&descSize=17)" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:111827,45:312E81,100:0891B2&text=Pratyush%20Banerjee&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20BACKEND%20%7C%20GENAI&descSize=15&descAlignY=59&animation=fadeIn" />
 
-\<br/>
+<br/>
 
-\<a href="[https://pratyush.us.ci/](https://pratyush.us.ci/)"> \<img src="[https://cdn.simpleicons.org/vercel/white](https://cdn.simpleicons.org/vercel/white)" width="27" height="27" alt="Portfolio"/> \</a> \&nbsp;\&nbsp;\&nbsp; \<a href="[https://github.com/CodedBy-Pratyush](https://github.com/CodedBy-Pratyush)"> \<img src="[https://cdn.simpleicons.org/github/white](https://cdn.simpleicons.org/github/white)" width="27" height="27" alt="GitHub"/> \</a> \&nbsp;\&nbsp;\&nbsp; \<a href="[https://linkedin.com/in/pratyush-banerjee-0a0642284](https://linkedin.com/in/pratyush-banerjee-0a0642284)"> \<img src="[https://cdn.simpleicons.org/linkedin/0A66C2](https://cdn.simpleicons.org/linkedin/0A66C2)" width="27" height="27" alt="LinkedIn"/> \</a> \&nbsp;\&nbsp;\&nbsp; \<a href="mailto\:pratyushbanerjee75\@gmail.com"> \<img src="[https://cdn.simpleicons.org/gmail/EA4335](https://cdn.simpleicons.org/gmail/EA4335)" width="27" height="27" alt="Email"/> \</a>
+<a href="https://pratyush.us.ci/">
+<img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="25" height="25" alt="Portfolio"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/CodedBy-Pratyush">
+<img src="https://cdn.simpleicons.org/github/FFFFFF" width="25" height="25" alt="GitHub"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://linkedin.com/in/pratyush-banerjee-0a0642284">
+<img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="25" height="25" alt="LinkedIn"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:pratyushbanerjee75@gmail.com">
+<img src="https://cdn.simpleicons.org/gmail/EA4335" width="25" height="25" alt="Email"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1500&color=38BDF8&center=true&vCenter=true&width=700&lines=Nothing+Changes+If+Nothing+Changes](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=20\&duration=3000\&pause=1500\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Nothing+Changes+If+Nothing+Changes)." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1800&color=A78BFA&center=true&vCenter=true&width=750&lines=Nothing+Changes+If+Nothing+Changes." />
 
-\</div>
+<br/>
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+<h2 align="center">👨‍💻 About Me</h2>
 
-\<table>
-\<tr>
-\<td width="65%" valign="top">
+<table border="0">
+<tr>
+<td width="65%" valign="middle">
 
-I'm a **Full Stack Developer** focused on backend engineering and AI-integrated application development.
+I'm a **Full Stack Developer** passionate about backend engineering and AI-integrated application development.
 
-- Building scalable applications with the MERN stack.
+- Building scalable web applications with the MERN stack.
 - Developing REST APIs, authentication and payment systems.
-- Exploring LLM integrations, Generative AI and Agentic AI.
-- Strengthening Data Structures & Algorithms with Java.
-- Interested in building reliable, production-ready software.
+- Exploring Generative AI, LLMs and Agentic AI.
+- Practicing Data Structures & Algorithms using Java.
+- Focused on writing clean, maintainable and reliable code.
 
-**Currently:** Improving my backend engineering and Agentic AI skills while looking for opportunities to contribute to real-world projects.
+**Currently:** Strengthening backend engineering skills and exploring Agentic AI while seeking opportunities to contribute to real-world software.
 
-\</td>
-\<td width="35%" align="center" valign="middle">
+</td>
+<td width="35%" align="center" valign="middle">
 
-\<img src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" width="230" />
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="230" alt="Developer coding animation"/>
 
-\</td>
-\</tr>
-\</table>
-
----
-
-## 🛠️ Technologies & Tools
-
-\<div align="center">
-
-### Programming Languages
-
-\<img src="[https://skillicons.dev/icons?i=java,js,ts,html,css&perline=5](https://skillicons.dev/icons?i=java,js,ts,html,css\&perline=5)" height="38" />
-
-### Frontend Development
-
-\<img src="[https://skillicons.dev/icons?i=react,vite,tailwind&perline=5](https://skillicons.dev/icons?i=react,vite,tailwind\&perline=5)" height="38" />
-
-### Backend & Databases
-
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis&perline=5](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis\&perline=5)" height="38" />
-
-### Developer Tools
-
-\<img src="[https://skillicons.dev/icons?i=git,github,postman,docker,vscode&perline=5](https://skillicons.dev/icons?i=git,github,postman,docker,vscode\&perline=5)" height="38" />
-
-\</div>
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Analytics
+<h2 align="center">⚡ Technologies & Tools</h2>
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=CodedBy-Pratyush&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=CodedBy-Pratyush\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&icon_color=38BDF8\&text_color=C9D1D9)" />
+<h3>Programming Languages</h3>
 
-\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=CodedBy-Pratyush&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8](https://github-readme-streak-stats.herokuapp.com/?user=CodedBy-Pratyush\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8)" />
+<img src="https://skillicons.dev/icons?i=java,js,ts,html,css&theme=dark" height="42" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img width="50%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=CodedBy-Pratyush&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=CodedBy-Pratyush\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&text_color=C9D1D9)" />
+<h3>Frontend Development</h3>
 
-\</div>
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" height="42" />
+
+<br/><br/>
+
+<h3>Backend & Databases</h3>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis&theme=dark" height="42" />
+
+<br/><br/>
+
+<h3>Developer Tools</h3>
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,docker,vscode&theme=dark" height="42" />
+
+</div>
 
 ---
 
-\<div align="center">
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=CodedBy-Pratyush&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=CBD5E1&ring_color=22D3EE" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=CodedBy-Pratyush&hide_border=true&background=0D1117&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" />
+
+<br/><br/>
+
+<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodedBy-Pratyush&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=CBD5E1" />
+
+</div>
+
+---
+
+<h2 align="center">🤝 Connect With Me</h2>
+
+<div align="center">
+
+<a href="https://pratyush.us.ci/">
+<img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=FFFFFF" />
+</a>
+&nbsp;
+<a href="https://github.com/CodedBy-Pratyush">
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+</a>
+&nbsp;
+<a href="https://linkedin.com/in/pratyush-banerjee-0a0642284">
+<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+</a>
+&nbsp;
+<a href="mailto:pratyushbanerjee75@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a>
+
+<br/><br/>
 
 **Open to internships, junior developer roles and meaningful collaborations.**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1B4965,100:0D1B2A&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:38BDF8,50:1B4965,100:0D1B2A\&height=100\&section=footer)" width="100%" />
+<br/>
 
-\</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0891B2,50:312E81,100:111827" />
+
+</div>
