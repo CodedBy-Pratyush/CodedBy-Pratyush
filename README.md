@@ -1,109 +1,148 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,50:1B4965,100:38BDF8&height=220&section=header&text=Pratyush%20Banerjee&fontSize=48&fontColor=E0F7FA&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Backend%20%7C%20GenAI&descAlignY=58&descSize=18" width="100%" alt="Pratyush Banerjee"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:09090B,45:172554,100:7C3AED&text=Pratyush%20Banerjee&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20BACKEND%20%7C%20GENAI&descSize=16&descAlignY=60&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Code.+Break.+Debug.+Repeat.;Building+ideas+into+real+products.;Always+learning.+Always+building." alt="Typing animation"/>
+<br/>
+
+<a href="https://pratyush.us.ci/">
+<img src="https://img.shields.io/badge/PORTFOLIO-09090B?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio"/>
+</a>
+<a href="https://github.com/CodedBy-Pratyush">
+<img src="https://img.shields.io/badge/GITHUB-09090B?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+</a>
+<a href="https://linkedin.com/in/pratyush-banerjee-0a0642284">
+<img src="https://img.shields.io/badge/LINKEDIN-09090B?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
+</a>
+<a href="mailto:pratyushbanerjee75@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-09090B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/>
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3500&pause=1800&color=A78BFA&center=true&vCenter=true&width=750&lines=Nothing+Changes+If+Nothing+Changes." />
 
 </div>
 
-<br>
+---
+
+## 01 / ABOUT ME
+
+### Hey, I'm Pratyush 👋
+
+- 💻 Full Stack Developer from Kolkata, India.
+- ⚙️ Focused on Backend Engineering and scalable APIs.
+- 🔐 Interested in Authentication, Payment Integration and System Design.
+- 🤖 Exploring Generative AI, LLMs and Agentic AI.
+- 🧩 Practicing Data Structures & Algorithms using Java.
+- 🚀 Always learning, building and improving.
+
+<div align="center">
+
+**Driven by Curiosity. Focused on Growth.**
+
+</div>
+
+---
+
+## 02 / TECH STACK
+
+<div align="center">
 
 <table>
 <tr>
-<td width="60%" valign="middle">
-
-## 👨‍💻 About Me
-
-**Full Stack Developer** · Student · Kolkata, India
-
-Backend-focused developer building REST APIs, secure authentication systems, payment integrations, and AI-powered applications.
-
-- 🌱 Exploring **GenAI & Agentic AI**
-- 💻 Working with **Java, JavaScript, Node.js, Express**
-- 🗄️ Working with **MongoDB, PostgreSQL, Redis**
-- 🧠 Interested in **Backend Engineering, DSA & AI**
-- 📫 **pratyushbanerjee75@gmail.com**
-- ⚡ Turning ideas into functional applications.
-
+<td width="180"><b>LANGUAGES</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=java,js,ts,html,css&theme=dark" height="32" />
 </td>
-
-<td width="40%" align="center" valign="middle">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="Developer coding at computer setup"/>
-
+</tr>
+<tr>
+<td><b>FRONTEND</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" height="32" />
+</td>
+</tr>
+<tr>
+<td><b>BACKEND</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" height="32" />
+</td>
+</tr>
+<tr>
+<td><b>DATABASES & CACHE</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,redis&theme=dark" height="32" />
+</td>
+</tr>
+<tr>
+<td><b>AI / LLM</b></td>
+<td>
+<img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white" />
+</td>
+</tr>
+<tr>
+<td><b>DEVELOPER TOOLS</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=git,github,postman,docker,vscode&theme=dark" height="32" />
 </td>
 </tr>
 </table>
 
-<br>
+</div>
 
-## 🛠️ Tech Stack
+---
+
+## 03 / GITHUB ACTIVITY
 
 <div align="center">
 
-### Languages
+### 🔥 Contribution Streak
 
-<img src="https://skillicons.dev/icons?i=java,js,ts,html,css" alt="Languages"/>
+<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=CodedBy-Pratyush&theme=transparent&hide_border=true&ring=7C3AED&fire=22D3EE&currStreakLabel=7C3AED&sideLabels=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=64748B" />
 
-### Frontend
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind" alt="Frontend"/>
+### 💻 Most Used Languages
 
-### Backend & Database
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodedBy-Pratyush&layout=compact&theme=transparent&hide_border=true&title_color=7C3AED&text_color=CBD5E1&bg_color=00000000" />
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis" alt="Backend and databases"/>
+<br/><br/>
 
-### Tools & Platforms
+### 📈 GitHub Statistics
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,docker" alt="Tools and platforms"/>
+<img width="65%" src="https://github-readme-stats.vercel.app/api?username=CodedBy-Pratyush&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=transparent&title_color=7C3AED&icon_color=22D3EE&text_color=CBD5E1&bg_color=00000000" />
 
 </div>
 
-<br>
+---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=CodedBy-Pratyush&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1B2A&title_color=38BDF8&icon_color=38BDF8&text_color=E0F7FA" alt="GitHub statistics"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodedBy-Pratyush&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1B2A&title_color=38BDF8&text_color=E0F7FA" alt="Top languages"/>
-
-<br>
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=CodedBy-Pratyush&theme=tokyonight&hide_border=true&background=0D1B2A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub contribution streak"/>
-
-</div>
-
-<br>
-
-## 🌐 Connect With Me
+## 04 / CONNECT
 
 <div align="center">
-
-<a href="https://github.com/CodedBy-Pratyush">
-<img src="https://img.shields.io/badge/GitHub-0D1B2A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<a href="https://linkedin.com/in/pratyush-banerjee-0a0642284">
-<img src="https://img.shields.io/badge/LinkedIn-1B4965?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="mailto:pratyushbanerjee75@gmail.com">
-<img src="https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
 
 <a href="https://pratyush.us.ci/">
-<img src="https://img.shields.io/badge/Portfolio-0D1B2A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+<img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="28" height="28" alt="Portfolio"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/CodedBy-Pratyush">
+<img src="https://cdn.simpleicons.org/github/FFFFFF" width="28" height="28" alt="GitHub"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://linkedin.com/in/pratyush-banerjee-0a0642284">
+<img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="28" height="28" alt="LinkedIn"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:pratyushbanerjee75@gmail.com">
+<img src="https://cdn.simpleicons.org/gmail/EA4335" width="28" height="28" alt="Email"/>
 </a>
 
-</div>
+<br/><br/>
 
-<br>
+**Building Today. Becoming Better Tomorrow.**
 
-<div align="center">
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,50:1B4965,100:38BDF8&height=100&section=footer" width="100%" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:7C3AED,50:172554,100:09090B" />
 
 </div>
