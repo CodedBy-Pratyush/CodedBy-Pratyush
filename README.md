@@ -100,17 +100,6 @@
 ### 🔥 Contribution Streak
 
 <img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=CodedBy-Pratyush&theme=transparent&hide_border=true&ring=7C3AED&fire=22D3EE&currStreakLabel=7C3AED&sideLabels=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=64748B" />
-
-
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/CodedBy-Pratyush/CodedBy-Pratyush/output/dist/pacman.svg"
-    width="100%"
-    alt="Pacman Contribution Graph"
-  />
-</div>
-
-
 <br/><br/>
 
 ### 💻 Most Used Languages
